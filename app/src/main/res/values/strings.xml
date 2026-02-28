@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hourly Chime</string>
+
+    <!-- Master toggle -->
+    <string name="label_master">Hourly Chime</string>
+    <string name="desc_master">Plays a chime or announces the time every hour</string>
+    <string name="desc_master_off">Turn off the toggle to stop all chimes and background activity.</string>
+
+    <!-- Sections -->
+    <string name="section_mode">Alert Mode</string>
+    <string name="section_sound">Chime Sound</string>
+    <string name="section_mute">Mute Schedules</string>
+
+    <!-- Mode options -->
+    <string name="mode_both">Ding + Time announcement</string>
+    <string name="mode_ding">Ding only</string>
+    <string name="mode_tts">Time announcement only</string>
+
+    <!-- Sound -->
+    <string name="default_sound">Default notification sound</string>
+
+    <!-- Buttons -->
+    <string name="btn_change">Change</string>
+    <string name="btn_add">+ Add</string>
+    <string name="add_mute">Add Mute Window</string>
+    <string name="delete_mute">Delete mute schedule</string>
+
+    <!-- Dialog -->
+    <string name="label_from">From</string>
+    <string name="label_to">To</string>
+    <string name="label_days">Days</string>
+
+    <!-- Test button -->
+    <string name="section_test">Test</string>
+    <string name="desc_test">Plays the chime right now using your current settings</string>
+    <string name="btn_test">Test Chime</string>
+
+    <!-- Permission dialog -->
+    <string name="perm_alarm_title">Permission Required</string>
+    <string name="perm_alarm_message">Hourly Chime needs permission to schedule exact alarms so chimes fire precisely on the hour. Tap OK to grant this in Settings.</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Information section -->
+    <string name="section_info">Information</string>
+    <string name="info_body">The test button plays the chime manually. Automatic hourly chimes may be delayed or skipped depending on your phone\'s settings.</string>
+    <string name="battery_title">Battery Setting</string>
+    <string name="btn_open_app_settings">Open App Settings</string>
+    <string name="battery_body">Go to Settings - Apps - Hourly Chime - Battery - set to Unrestricted.\n\nThis app only wakes up for a few seconds each hour to play the chime. Unrestricted mode does not drain your battery.</string>
+
+    <!-- Stopping the app section -->
+    <string name="stopping_title">Stopping the App</string>
+    <string name="stopping_body">Dismissing the notification or closing the app from recent apps does not always stop the chimes. To fully stop all chimes and background activity, use the toggle above.</string>
+
+    <!-- Foreground service notification -->
+    <string name="service_notification_text">Hourly chime is active. Tap to open.</string>
+    <string name="service_channel_name">Chime Service</string>
+    <string name="service_channel_desc">Keeps hourly chimes running in the background</string>
+
+    <!-- Notification channel -->
+    <string name="channel_name">Hourly Chime</string>
+    <string name="channel_desc">Shows the current time on each hour</string>
+</resources>

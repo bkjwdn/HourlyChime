@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    compileSdk 34
+    namespace 'com.hourly.chime'
+
+    defaultConfig {
+        applicationId "com.hourly.chime"
+        minSdk 19          // Android 4.4 KitKat — widest possible device coverage
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true              // R8 dead-code removal + obfuscation
+            shrinkResources true            // Remove unused resources
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'),
+                    'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+            shrinkResources false
+        }
+    }
+
+    // Generate per-ABI APKs — smaller download per device on Play Store
+    splits {
+        abi {
+            enable true
+            reset()
+            include "armeabi-v7a", "arm64-v8a", "x86", "x86_64"
+            universalApk false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    // No data binding / view binding — plain findViewById keeps footprint minimal
+    buildFeatures {
+        dataBinding false
+        viewBinding false
+    }
+}
+
+// Zero external dependencies — pure Android SDK only
+dependencies {}
